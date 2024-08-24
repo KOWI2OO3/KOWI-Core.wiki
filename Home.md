@@ -1,1 +1,1 @@
-Welcome to the KOWI-Core wiki!
+Welcome to the KOWI Core wiki!
