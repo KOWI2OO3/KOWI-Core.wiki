@@ -1,2 +1,2 @@
 Basics
-[Item Register](Basics/2.%20Item%20Register.md)
+[Item Register](2.%20Basics/2.%20Item%20Register.md)
